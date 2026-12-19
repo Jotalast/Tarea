@@ -1,0 +1,17 @@
+# Tarea
+
+Tarea de la asignatura optativa
+
+
+## Estructura
+
+	index.html
+	README.md
+	.gitignore
+	.vscode
+	.git
+
+## Mejoras implementadas
+
+- **Menú de navegación (feature/menu):** barra de navegación superior con enlaces internos a las distintas secciones de la página.
+- **Footer con redes sociales (feature/footer):** pie de página con enlaces de texto a los perfiles sociales del proyecto.
