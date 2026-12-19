@@ -2,13 +2,17 @@
 
 Tarea de la asignatura optativa
 
+# Tabla de contenidos
+- [Leguaje](#leguaje)
+- [Estructura](#estructura)
+- [Mejoras](#mejoras)
 
-## Tecnologías utilizadas
+
+## Lenguaje
 
 - HTML
 
 
-# Tabla de contenidos
 
 ## Estructura
 
@@ -18,7 +22,7 @@ Tarea de la asignatura optativa
 	.vscode
 	.git
 
-## Mejoras implementadas
+## Mejoras
 
 - **Menú de navegación (feature/menu):** barra de navegación superior con enlaces internos a las distintas secciones de la página.
 - **Footer con redes sociales (feature/footer):** pie de página con enlaces de texto a los perfiles sociales del proyecto.
